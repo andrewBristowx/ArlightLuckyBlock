@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="arlightluckyblock"
+version="${version}"
+displayName="Arlight Lucky Block"
+description="Lucky Block animado y objetos especiales GeckoLib para LuckyBlock Islands."
+[[dependencies.arlightluckyblock]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.arlightluckyblock]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.arlightluckyblock]]
+modId="geckolib"
+type="required"
+versionRange="[4.9.2,)"
+ordering="AFTER"
+side="BOTH"
