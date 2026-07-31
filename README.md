@@ -1,5 +1,17 @@
-# ArlightLuckyBlock
+# ArlightLuckyBlock 1.2.2
 
-Mod Lucky Block del servidor Pony0n.
+Mod NeoForge 1.21.1 para el Lucky Block animado y los objetos personalizados de LuckyBlock Islands.
 
-La fuente estable se importa desde Drive y se compila automáticamente con GitHub Actions usando Java 21.
+## Requisitos
+
+- Java 21
+- NeoForge 21.1.235
+- GeckoLib 4.9.2 o posterior
+
+## Compilación
+
+```bash
+./gradlew clean build
+```
+
+El JAR se genera en `build/libs/ArlightLuckyBlock-1.2.2.jar`.
